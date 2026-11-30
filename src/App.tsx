@@ -1,0 +1,79 @@
+
+import { useState } from 'react';
+import './App.css';
+
+import Home from './pages/Home';
+import About from './pages/About';
+import Contact from './pages/Contact';
+import Cv from './pages/Cv';
+import Folio from './pages/Folio';
+
+type Page = 'home' | 'about' | 'contact' | 'cv' | 'folio';
+
+function App() {
+
+  const [activePage, setActivePage] = useState<Page>('home');
+
+  const pages = {
+    home: <Home />,
+    about: <About />,
+    cv: <Cv />,
+    folio: <Folio />,
+    contact: <Contact />
+  };
+
+  return (
+    <div className="site">
+
+      <header className="site-header">
+
+        <div className="container header-inner">
+
+          <div className="logo">
+            Save That Cat
+          </div>
+
+          <nav className="main-nav">
+
+            <button onClick={() => setActivePage('home')}>
+              Home
+            </button>
+
+            <button onClick={() => setActivePage('cv')}>
+              CV
+            </button>
+
+            <button onClick={() => setActivePage('folio')}>
+              Folio
+            </button>
+
+            <button onClick={() => setActivePage('contact')}>
+              Contact
+            </button>
+
+          </nav>
+
+        </div>
+
+      </header>
+
+      <main className="site-content">
+        <div className="container">
+          {pages[activePage]}
+        </div>
+
+      </main>
+
+      <footer className="site-footer">
+
+        <div className="container">
+          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP and SVG</p>
+        </div>
+
+      </footer>
+
+    </div>
+  );
+}
+
+export default App;

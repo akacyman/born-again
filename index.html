@@ -1097,7 +1097,7 @@ Insert fake code here
 <!-- Start Frame 06 -->
 <g id="frame06" opacity="1">
 
-<rect width="720" height="700" fill="white"/>
+<rect width="720" height="700" fill="white" opacity="0"/>
 
 <g id="frame06_button01_cv" opacity="1">
 <rect x="167" y="110" width="245" height="58" rx="24" fill="#8358C3"/>
@@ -1298,8 +1298,14 @@ startTime += 0.2
             timeline.to(".comic-text",0.4,{scale:1,transformOrigin:"top right",y:1,opacity:1},startTime)
 
 
+startTime += 3
             
+timeline.set("#frame01,#frame03,#frame04,#frame05",{opacity:0},startTime)
+timeline.set("#frame02_box,#svg-fake-code",{opacity:0},startTime)
 
+timeline.set("#frame06,#frame06",{opacity:1},startTime)
+
+timeline.set("#frame02_person",{opacity:1,x:130},startTime)
 
 
 

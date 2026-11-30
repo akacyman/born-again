@@ -8,6 +8,8 @@ import Contact from './pages/Contact';
 import Cv from './pages/Cv';
 import Folio from './pages/Folio';
 
+import caticon from './assets/morrisicon.svg';
+
 type Page = 'home' | 'about' | 'contact' | 'cv' | 'folio';
 
 function App() {
@@ -29,8 +31,12 @@ function App() {
 
         <div className="container header-inner">
 
+          <div className="logo-image">
+             <img src={caticon} alt="Save That Cat" />
+          </div>
+
           <div className="logo">
-            Save That Cat
+             Save That Cat
           </div>
 
           <nav className="main-nav">
@@ -67,7 +73,7 @@ function App() {
       <footer className="site-footer">
 
         <div className="container">
-          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP and SVG</p>
+          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP, SVG and HEART</p>
         </div>
 
       </footer>

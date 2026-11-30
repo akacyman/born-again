@@ -17,7 +17,8 @@
 /* Header */
 
 .site-header {
-  background: #222;
+  background: linear-gradient(to bottom, #6EB440 49%, #80CC4E 51%);
+
   color: #fff;
 }
 
@@ -25,13 +26,14 @@
   min-height: 70px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 24px;
 }
 
 .logo {
   font-size: 22px;
   font-weight: bold;
+  flex-grow: 1;
 }
 
 .main-nav {
@@ -49,7 +51,7 @@
 }
 
 .main-nav button:hover {
-  background: #444;
+  background: #80CC4E;
 }
 
 /* Main content */
@@ -63,7 +65,7 @@
 
 .site-footer {
   padding: 20px 0;
-  background: #222;
+  background: #6EB440;
   color: #fff;
   font-size: 14px;
 }
@@ -72,10 +74,14 @@
 
 @media (max-width: 600px) {
 
+  .logo {
+    display: none;
+  }
+
   .header-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 16px 0;
+    flex-direction: row;
+    /*align-items: flex-start;*/
+    /*padding: 16px 0;*/
   }
 
   .main-nav {

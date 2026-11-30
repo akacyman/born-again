@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Live Preview</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            height: calc(100vh - 40px);
+        }
+
+        .panel {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin: 0 0 10px;
+        }
+
+        textarea {
+            flex: 1;
+            width: 100%;
+            padding: 15px;
+            resize: none;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 13px;
+            line-height: 1.5;
+            background: #fff;
+        }
+
+        #preview {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            overflow: auto;
+        }
+
+        #preview svg {
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                grid-template-columns: 1fr;
+                grid-template-rows: 1fr 1fr;
+                height: calc(100vh - 40px);
+            }
+        }
+    </style>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="panel">
+            <h2>SVG code</h2>
+            <textarea id="svgCode" spellcheck="false">
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 300 200">
+
+    <rect width="300" height="200" fill="#eeeeee"/>
+
+    <circle cx="150" cy="100" r="60"
+            fill="#3498db"/>
+
+    <text x="150" y="190"
+          text-anchor="middle"
+          font-size="16">
+        Hello SVG
+    </text>
+
+</svg>
+            </textarea>
+        </div>
+
+        <div class="panel">
+            <h2>Live preview</h2>
+            <div id="preview"></div>
+        </div>
+
+    </div>
+
+    <script>
+        const svgCode = document.getElementById('svgCode');
+        const preview = document.getElementById('preview');
+
+        function updatePreview() {
+            preview.innerHTML = svgCode.value;
+        }
+
+        svgCode.addEventListener('input', updatePreview);
+
+        // Initial render
+        updatePreview();
+    </script>
+
+</body>
+</html>

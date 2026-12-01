@@ -23,7 +23,7 @@
             font-family: Roboto, sans-serif;
         }
 
-       .container {
+       .svgcontainer {
     min-height: 100vh;
     padding: 10px;
     display: flex;
@@ -33,23 +33,23 @@
     box-sizing: border-box;
 }
 
-        .container-1 {
+        .svgcontainer-1 {
             width: 40%;
             background: #FFFFFF;
             padding: 20px;
         }
 
-        .container-2 {
+        .svgcontainer-2 {
             width: 60%;
             background: #FFFFFF;
         }
 
-        .svg-container {
+        .svg-svgcontainer {
             width: auto;
             height: 100%;
         }
 
-        .layout {
+        .svglayout {
             display: flex;
             width: 100%;
             min-height: 100vh;
@@ -118,7 +118,7 @@
 
         /* Mobile layout */
         @media (max-width: 768px) {
-            .layout {
+            .svglayout {
                 flex-direction: column;
                 min-height: unset;
             }
@@ -130,16 +130,16 @@
     height: 36px;
 }
 
-            .container-1,
-            .container-2 {
+            .svgcontainer-1,
+            .svgcontainer-2 {
                 width: auto;
             }
 
-            .container {
+            .svgcontainer {
                 min-height: unset;
             }
 
-            .svg-container {
+            .svg-svgcontainer {
                 width: 100%;
                 height: auto;
             }
@@ -149,9 +149,9 @@
 
 <body>
 
-    <main class="layout">
+    <main class="svglayout">
 
-        <div class="container container-1">
+        <div class="svgcontainer svgcontainer-1">
             <div class="comic-panel">
     
 
@@ -180,8 +180,8 @@ LET ME TELL YOU ABOUT MY FRIEND SIMON
 </div>
         </div>
 
-        <div class="container container-2">
-            <div class="svg-container" style="">
+        <div class="svgcontainer svgcontainer-2">
+            <div class="svg-svgcontainer" style="">
 <svg width="100%" height="100%" preserveAspectRatio="xMidYMid" viewBox="0 0 720 700" style="overflow: hidden;">
 <defs>
     <clipPath id="svgBounds">

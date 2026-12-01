@@ -1,0 +1,115 @@
+.svgcontainer {
+
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* Horizontal centring */
+    justify-content: center;  /* Vertical centring */
+    box-sizing: border-box;
+}
+
+.svgcontainer-1 {
+    width: 40%;
+    background: #FFFFFF;
+    padding: 20px;
+}
+
+.svgcontainer-2 {
+    width: 60%;
+    background: #FFFFFF;
+}
+
+.svg-svgcontainer {
+    width: auto;
+    height: 100%;
+}
+
+.svglayout {
+    display: flex;
+    width: 100%;
+
+}
+
+.comic-panel {
+    position: relative;
+    width: 100%;
+
+    opacity: 0;
+}
+
+.comic-avatar {
+    position: absolute;
+    top: -22px;
+    right: -22px;
+    width: 70px;
+    height: 60px;
+    object-fit: cover;
+    background: none;
+}
+
+#frame01, #frame02,#frame03,#frame04,#frame05,#frame06 {
+    opacity: 0;
+}
+
+.comic-text {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #fff;
+    border: 2px solid #4D8FCD;
+    border-radius: 12px;
+    box-sizing: border-box;
+    background: #56A1E8;
+    color: #FFF;
+}
+
+.comic-text p {
+    padding: 5px 0px;
+    grid-area: 1 / 1;
+    margin: 0;
+    line-height: 1.5;
+    display: block;
+    top: 0px;
+    opacity: 0;
+    font-size: clamp(16px, 2vw, 28px);
+}
+
+.comic-parapgraph.f01 {
+    opacity: 1;
+    display: block;
+}
+
+.svg-fake-code {
+    font-size: 12px;
+    opacity: 0.4;
+}
+
+@media (max-width: 768px) {
+    .svglayout {
+        flex-direction: column;
+        min-height: unset;
+    }
+
+    .comic-avatar {
+        top: -12px;
+        right: -12px;
+        width: 42px;
+        height: 36px;
+    }
+
+    .svgcontainer-1,
+    .svgcontainer-2 {
+        width: auto;
+    }
+
+    .svgcontainer {
+        min-height: unset;
+    }
+
+    .svg-svgcontainer {
+        width: 100%;
+        height: auto;
+    }
+}

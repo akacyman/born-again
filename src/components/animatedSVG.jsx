@@ -1,3 +1,4 @@
+import '../styles/svg.css';
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import caticon from '../assets/morrisicon.svg';
@@ -112,9 +113,8 @@ const timeline = gsap.timeline();
 
 
 
-            startTime +=2;
-// #frame02_box
-// #frame02_person
+            startTime +=3.5;
+
             timeline.to("#frame02",duration,{opacity:1},startTime)
             timeline.to(".comic-text",duration,{scale:0,transformOrigin:"top right",y:1,opacity:1},startTime)
             startTime += overlap + 0.1;
@@ -131,7 +131,7 @@ const timeline = gsap.timeline();
             
             timeline.to(".comic-text",0.4,{scale:1,transformOrigin:"top right",y:1,opacity:1},startTime)
 
-            startTime +=2;
+            startTime +=3.5;
 
 
             timeline.to("#frame03",duration,{opacity:1},startTime)
@@ -151,7 +151,7 @@ const timeline = gsap.timeline();
             }
 
 
-             startTime +=2;
+             startTime +=3;
 
              timeline.to(".comic-text",duration,{scale:0,transformOrigin:"top right",y:1,opacity:1},startTime+0.2)
             startTime += overlap + 0.1;
@@ -179,7 +179,7 @@ const timeline = gsap.timeline();
 
 
 
-            startTime +=2;
+            startTime +=3;
 
             timeline.to(".comic-text",duration,{scale:0,transformOrigin:"top right",y:1,opacity:1},startTime+0.2)
             startTime += overlap + 0.3;
@@ -282,23 +282,26 @@ timeline.to("#frame06_button03_contact",0.4,{x:0,opacity:1},startTime)
     
 
     <div className="comic-text">
-        <p className="comic-parapgraph f01">WELCOME TO SAVETHATCAT.COM
-LET ME TELL YOU ABOUT MY FRIEND SIMON
+        <p className="comic-parapgraph f01">Welcome to SAVETHATCAT.COM.<br></br>
+Let me tell you about my mate&nbsp;Simon.
         </p>
 
-        <p className="comic-parapgraph f02">WELCOME FOR LAST 11 YEARS HE HAPPILY WORKED AT AS A DIGITAL DEVELOPER FOR AN ADVERTISING AGENCY
+        <p className="comic-parapgraph f02">
+          He worked happily as a DIGITAL DEVELOPER for an Advertising agency for 11&nbsp;YEARS.
         </p>
 
-        <p className="comic-parapgraph f03">YOU MAY RECOGNISE SOME OF THE BRANDS HE WORKED ON
+        <p className="comic-parapgraph f03">You may recognise these BRANDS he worked&nbsp;with.
         </p>
 
-        <p className="comic-parapgraph f04">OR THE TECHNICAL SKILLS USED.
+        <p className="comic-parapgraph f04">or the TECHNICAL TOOLS he utilised.
         </p>
 
-        <p className="comic-parapgraph f05">SADDLY AI MADE HIS ROLE REDUNDANT
+        <p className="comic-parapgraph f05">
+          Saddly AI made his role redundant
         </p>
 
-        <p className="comic-parapgraph f06">SIMON IS CURRENTLY LOOKING FOR OPPORTUNITIES IN FRONT END AND FULL STACK DEVELOPMENT.
+        <p className="comic-parapgraph f06">
+          Simon is currently looking for opportunites in Front&nbsp;End and Full&nbsp;Stack DEVELOPMENT
         </p>
     </div>
     <img id="catIcon" src={caticon} alt="" className="comic-avatar"/>

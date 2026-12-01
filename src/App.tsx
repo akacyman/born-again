@@ -17,7 +17,7 @@ function App() {
   const [activePage, setActivePage] = useState<Page>('home');
 
   const pages = {
-    home: <Home />,
+    home: <Home setActivePage={setActivePage} />,
     about: <About />,
     cv: <Cv />,
     folio: <Folio />,

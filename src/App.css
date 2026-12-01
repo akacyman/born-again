@@ -12,11 +12,13 @@
 .container {
   width: min(100% - 40px, 1100px);
   margin: 0 auto;
+  display: flex;
 }
 
 /* Header */
 
 .site-header {
+  display: flex;
   background: linear-gradient(to bottom, #6EB440 49%, #80CC4E 51%);
 
   color: #fff;
@@ -57,6 +59,7 @@
 /* Main content */
 
 .site-content {
+  display: flex;
   flex: 1;
   padding: 60px 0;
 }
@@ -68,6 +71,10 @@
   background: #6EB440;
   color: #fff;
   font-size: 14px;
+}
+
+.home-page {
+  display: flex;
 }
 
 /* Mobile */
@@ -100,7 +107,7 @@
 }
 
        .svgcontainer {
-    min-height: 100vh;
+
     padding: 10px;
     display: flex;
     flex-direction: column;
@@ -128,7 +135,7 @@
         .svglayout {
             display: flex;
             width: 100%;
-            min-height: 100vh;
+
         }
 
 
@@ -159,11 +166,12 @@
 /* Dialogue */
 .comic-text {
     display: grid;
+    place-items: center;
     width: 100%;
     box-sizing: border-box;
     padding: 20px;
     background: #fff;
-    border: 2px solid #222;
+    border: 2px solid #4D8FCD;
     border-radius: 12px;
     box-sizing: border-box;
     background: #56A1E8;
@@ -171,13 +179,14 @@
 }
 
 .comic-text p {
+  padding: 5px 0px;
     grid-area: 1 / 1;
     margin: 0;
     line-height: 1.5;
     display: block;
     top: 0px;
     opacity: 0;
-    font-size: clamp(16px, 2vw, 40px);
+    font-size: clamp(16px, 2vw, 28px);
 }
 
 .comic-parapgraph.f01 {

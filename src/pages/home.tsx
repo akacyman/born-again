@@ -1,8 +1,13 @@
 import AnimatedSVG from "../components/AnimatedSVG";
-function Home() {
+
+type HomeProps = {
+  setActivePage: (page: 'home' | 'about' | 'contact' | 'cv' | 'folio') => void;
+};
+
+function Home({ setActivePage }: HomeProps) {
   return (
     <section className="page home-page">
-       <AnimatedSVG />
+       <AnimatedSVG setActivePage={setActivePage} />
     </section>
   );
 }

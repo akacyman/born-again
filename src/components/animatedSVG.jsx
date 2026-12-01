@@ -216,7 +216,7 @@ startTime += 0.2
             timeline.to(".comic-text",0.4,{scale:1,transformOrigin:"top right",y:1,opacity:1},startTime)
 
 
-startTime += 3
+startTime += 5
         
 timeline.to("#frame03,#frame05",0.4,{opacity:0},startTime)
 timeline.set("#frame01,#frame02_box,#svg-fake-code",{opacity:0},startTime)

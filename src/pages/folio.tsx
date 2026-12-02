@@ -3,7 +3,8 @@ function Folio() {
   return (
     <section className="page folio-page">
       <article>
-        <h1>Simon Mealings Buzolich</h1>
+        <h1>Folio</h1>
+        <p>Coming soon</p>
       </article>
     </section>
   );

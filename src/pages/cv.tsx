@@ -1,7 +1,7 @@
 import '../styles/cv.css';
 function Cv() {
   return (
-    <section className="page folio-page">
+    <section className="page cv-page">
       <article className="cv">
 
       <header className="cv-header">
@@ -10,7 +10,7 @@ function Cv() {
 
         <p className="cv-contact">
           Melbourne, Victoria, Australia<br />
-          0424 862 485 | akacyman@gmail.com<br />
+          akacyman@proton.me<br />
           <a href="https://www.linkedin.com/in/mealings/" target="_blank" rel="noreferrer">LinkedIn</a> |
           <a href="https://github.com/akacyman" target="_blank" rel="noreferrer"> GitHub</a> |
           <a href="https://akacyman.github.io/iamnotarobot/" target="_blank" rel="noreferrer"> Portfolio</a>

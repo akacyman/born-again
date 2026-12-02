@@ -1,4 +1,4 @@
-import AnimatedSVG from "../components/AnimatedSVG";
+import AnimatedSVG from "../components/animatedSVG";
 
 type HomeProps = {
   setActivePage: (page: 'home' | 'about' | 'contact' | 'cv' | 'folio') => void;

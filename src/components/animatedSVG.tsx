@@ -1,9 +1,15 @@
 import '../styles/svg.css';
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import gsap from "gsap";
 import caticon from '../assets/morrisicon.svg';
 
-export default function AnimatedSVG({ setActivePage }) {
+type PageName = "about" | "contact" | "cv" | "folio" | "home";
+
+interface AnimatedSVGProps {
+  setActivePage: (page: PageName) => void;
+}
+
+export default function AnimatedSVG({ setActivePage }: AnimatedSVGProps) {
 
 const fakeCode = `
 <g id="frame02_person">
@@ -45,7 +51,12 @@ const fakeCode = `
 `
 
   useEffect(() => {
-    document.getElementById("svg-fake-code").innerText = fakeCode;
+    const fakeCodeElement = document.getElementById("svg-fake-code");
+
+if (fakeCodeElement) {
+  fakeCodeElement.innerText = fakeCode;
+}
+
 const timeline = gsap.timeline();
     function animateStory(){
             const setTime = 0.05;
@@ -597,13 +608,8 @@ Let me tell you about my mate&nbsp;Simon.
 <rect id="frame02_box" width="720" height="700" rx="30" fill="#FCFBB8"/>
 
 <foreignObject x="20" y="20" width="680" height="1000">
-
-        <div xmlns="http://www.w3.org/1999/xhtml"
-             className="svg-fake-code" id="svg-fake-code">
-
-        </div>
-
-    </foreignObject>
+    <div className="svg-fake-code" id="svg-fake-code"></div>
+</foreignObject>
 
 <g id="frame02_person">
 <path d="M143.517 672.497C143.517 659.577 217.122 649.102 307.917 649.102C398.713 649.102 400.109 675.294 400.109 688.215C400.109 701.136 398.713 695.891 307.917 695.891C217.122 695.891 143.517 685.418 143.517 672.497Z" fill="black" fillOpacity="0.103004"/>

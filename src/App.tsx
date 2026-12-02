@@ -2,11 +2,11 @@
 import { useState } from 'react';
 import './App.css';
 
-import Home from './pages/Home';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import Cv from './pages/Cv';
-import Folio from './pages/Folio';
+import Home from './pages/home';
+import About from './pages/about';
+import Contact from './pages/contact';
+import Cv from './pages/cv';
+import Folio from './pages/folio';
 
 import caticon from './assets/morrisicon.svg';
 

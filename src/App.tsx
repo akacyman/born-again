@@ -31,9 +31,9 @@ function App() {
 
         <div className="container header-inner">
 
-          <div className="logo-image">
-             <img src={caticon} alt="Save That Cat" />
-          </div>
+          <button className="logo-image" onClick={() => setActivePage('home')}>
+             <img src={caticon} alt="Save That Cat"  />
+          </button>
 
           <div className="logo">
              Save That Cat
@@ -73,7 +73,7 @@ function App() {
       <footer className="site-footer">
 
         <div className="container">
-          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP, SVG, community, humanity and heart.</p>
+          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, TypeScript, GSAP, SVG, community, humanity and heart.</p>
         </div>
 
       </footer>

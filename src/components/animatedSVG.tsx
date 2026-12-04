@@ -11,7 +11,7 @@ interface AnimatedSVGProps {
 
 export default function AnimatedSVG({ setActivePage }: AnimatedSVGProps) {
 
-          function formatSvgTspans(rawText, x = 0, maxChars = 130, lineHeight = '1.2em') {
+          function formatSvgTspans(rawText:string, x:number = 0, maxChars:number = 130, lineHeight: string = '1.2em') {
           // Escape special XML characters so characters like &, <, or > don't break the SVG
           const escapedText = rawText
             .replace(/&/g, '&amp;')
@@ -246,7 +246,7 @@ startTime += 5
         
 timeline.to("#frame03,#frame05",0.4,{opacity:0},startTime)
 timeline.set("#frame01,#frame02_box,#svg-fake-code",{opacity:0},startTime)
-timeline.set("#frame02_person",{x:130},startTime)
+timeline.set("#frame02_person",{opacity:0,x:130},startTime)
 timeline.set("#frame06_button01_cv,#frame06_button02_folio,#frame06_button03_contact",{x:30,opacity:0},startTime)
 
  timeline.to(".comic-text",duration,{scale:0,transformOrigin:"top right",y:1,opacity:1},startTime+0.2)

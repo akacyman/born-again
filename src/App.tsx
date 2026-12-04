@@ -20,7 +20,7 @@ function App() {
     home: <Home setActivePage={setActivePage} />,
     about: <About />,
     cv: <Cv />,
-    folio: <Folio />,
+    folio: <Folio setActivePage={setActivePage} />,
     contact: <Contact />
   };
 
@@ -73,7 +73,7 @@ function App() {
       <footer className="site-footer">
 
         <div className="container">
-          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP, SVG and HEART</p>
+          <p>© 2026 Simon Mealing Buzolich - Powered by REACT, GSAP, SVG, community, humanity and heart.</p>
         </div>
 
       </footer>

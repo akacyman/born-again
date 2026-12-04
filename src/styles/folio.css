@@ -1,0 +1,14 @@
+.folio {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 50px 30px;
+  color: #292929;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.folio h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}

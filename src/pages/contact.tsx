@@ -7,6 +7,7 @@ function Contact() {
 <form className="contact-form" action="https://formspree.io/f/xnpdezlp" method="POST">
   <h2> Let's talk</h2>  
   <p>Please connect via<br/>
+  Phone number provided on request<br/>
   akacyman@proton.me | <a href="https://www.linkedin.com/in/mealings/" target="_blank" rel="noreferrer">LinkedIn</a> or
   </p>
 

@@ -22,11 +22,11 @@
   height: 100%;
 
   /* Fallback for older Safari + modern stable viewport height */
-  width: max(0px, calc(100vh - 320px));
-  width: max(0px, calc(100svh - 320px));
+  width: max-content;
 
   /* Prevents the SVG from overflowing horizontally on narrow mobile screens */
-  max-width: 100%;
+  max-width: 720px;
+  max-height: 60svw;
   min-width: 360px;
 }
 
@@ -108,10 +108,26 @@
     clip-path: inset(0 calc(100% - 720px) calc(100% - 700px) 0);
 }
 
+@container (orientation: portrait) {
+  .svg-svgcontainer {
+        width: 60svw;
+    }
+}
+
+@container (orientation: landscape) {
+
+
+}
+
 @media (max-width: 768px) {
     .svglayout {
         flex-direction: column;
         min-height: unset;
+    }
+
+    .svg-svgcontainer {
+        width: max-content;
+        max-height: unset;
     }
 
 
@@ -135,6 +151,7 @@
     .svg-svgcontainer {
         width: 100%;
         min-width: unset;
+        max-width: 100%;
         height: auto;
     }
 }

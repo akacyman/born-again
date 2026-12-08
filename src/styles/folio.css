@@ -12,3 +12,36 @@
   font-size: 32px;
   margin: 0 0 8px;
 }
+
+.case-study-content.collapsed {
+  max-height: 480px;
+  overflow: hidden;
+  position: relative;
+}
+
+.case-study-content.expanded {
+  max-height: 5000px;
+}
+
+.case-study-content {
+  transition: max-height 0.4s ease;
+}
+
+.banner-demo {
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.readMoreBttn, .replayBttn {
+  background: #6EB440;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+
+.display-banners-container {
+  display:flex; flex-wrap:wrap; gap:10px;
+}

@@ -50,7 +50,7 @@ function App() {
             </button>
 
             <button onClick={() => setActivePage('folio')}>
-              Folio
+              Work
             </button>
 
             <button onClick={() => setActivePage('contact')}>

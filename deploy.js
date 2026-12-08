@@ -6,6 +6,12 @@ import path from 'node:path';
 const source = 'dist';
 const destination = '../save-that-cat';
 
+// Text replacements
+const replacements = [
+  ['/assets', 'assets'],
+  ['/banner', 'banner'],
+];
+
 // 1. Copy folder
 await fs.cp(source, destination, { recursive: true });
 
@@ -18,13 +24,15 @@ async function updateFiles(folder) {
 
     if (file.isDirectory()) {
       await updateFiles(filePath);
-    } else if (file.isFile() && /\.(html|css|js|svg|json)$/i.test(file.name)) {
-      const content = await fs.readFile(filePath, 'utf8');
 
-      await fs.writeFile(
-        filePath,
-        content.replaceAll('/assets', 'assets')
-      );
+    } else if (file.isFile() && /\.(html|css|js|svg|json)$/i.test(file.name)) {
+      let content = await fs.readFile(filePath, 'utf8');
+
+      for (const [search, replace] of replacements) {
+        content = content.replaceAll(search, replace);
+      }
+
+      await fs.writeFile(filePath, content);
     }
   }
 }

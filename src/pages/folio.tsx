@@ -2,7 +2,6 @@ import '../styles/folio.css';
 import AdxCaseStudy from '../components/AdxCaseStudy';
 import EdmBuilderCaseStudy from '../components/EdmBuilderCaseStudy';
 import FigmaGsapCaseStudy from '../components/FigmaGsapCaseStudy';
-import DisplayDemo from '../components/displayDemo';
 import { useState } from 'react';
 
 type HomeProps = {
@@ -19,17 +18,17 @@ function Folio({ setActivePage }: HomeProps) {
   const caseStudies = [
     {
       id: 'adx',
-      tags: ['HTML5', 'PHP', 'JSON', 'Node.js', 'TypeScript', 'Handlebars'],
+      tags: ['HTML5', 'PHP', 'JSON', 'Node.js', 'TypeScript', 'JavaScript', 'Handlebars', 'Banners'],
       component: <AdxCaseStudy />
     },
     {
       id: 'edm-builder',
-      tags: ['Node.js', 'JavaScript', 'MJML', 'JSON', 'AWS'],
+      tags: ['HTML5', 'Node.js', 'JavaScript', 'MJML', 'JSON', 'AWS', 'EDM'],
       component: <EdmBuilderCaseStudy />
     },
     {
       id: 'figma-gsap',
-      tags: ['Figma', 'TypeScript', 'Node.js', 'GSAP'],
+      tags: ['HTML5', 'Figma', 'TypeScript', 'JavaScript', 'Node.js', 'GSAP', 'Banners'],
       component: <FigmaGsapCaseStudy />
     }
   ];
@@ -45,7 +44,7 @@ function Folio({ setActivePage }: HomeProps) {
   const filteredStudies = selectedTags.length === 0
     ? caseStudies
     : caseStudies.filter(study =>
-        selectedTags.some(tag => study.tags.includes(tag))
+        selectedTags.every(tag => study.tags.includes(tag))
       );
 
   return (
@@ -61,6 +60,7 @@ function Folio({ setActivePage }: HomeProps) {
           if you want to see specific examples.
         </p>
         <hr />
+        <p><b>Filter</b> – Select tags to view matching examples. All selected tags must match (AND Logic).</p>
         <nav className="folio-filters" aria-label="Filter work by technology">
           {allTags.map(tag => (
           <button

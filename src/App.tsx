@@ -35,7 +35,7 @@ function SiteLayout() {
           </div>
 
           <nav className="main-nav">
-            <Link to="/">Home</Link>
+            <Link className="home" to="/">Home</Link>
             <Link to="/cv">CV</Link>
             <Link to="/folio">Work</Link>
             <Link to="/contact">Contact</Link>

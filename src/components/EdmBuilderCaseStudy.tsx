@@ -1,6 +1,5 @@
 
 import { useState } from 'react';
-import DisplayDemo from './displayDemo';
 
 function EdmBuilderCaseStudy() {
   const [edmExpanded, setedmExpanded] = useState(false);

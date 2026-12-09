@@ -11,6 +11,21 @@ hr {
   margin-top: 2rem;
 }
 
+.filter-bttn {
+  margin: 4px;
+  border: none;
+  padding: 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: #CCC;
+  color: #777;
+}
+
+.filter-bttn.active {
+  background: #56A1E8;
+  color: #FFF;
+}
+
 .folio h1 {
   font-size: 32px;
   margin: 0 0 8px;

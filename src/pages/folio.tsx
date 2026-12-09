@@ -9,7 +9,11 @@ type HomeProps = {
 };
 
 function Folio({ setActivePage }: HomeProps) {
-  const [expanded, setExpanded] = useState(false);
+  const [adxExpanded, setadxExpanded] = useState(false);
+  const [edmExpanded, setedmExpanded] = useState(false);
+  const [figmaGsapExpanded, setfigmaGsapExpanded] = useState(false);
+
+  
 
   return (
     <section className="page folio-page">
@@ -33,8 +37,8 @@ function Folio({ setActivePage }: HomeProps) {
         </p>
 
 
-
-        <div className={expanded ? 'case-study-content expanded' : 'case-study-content collapsed'}>
+      <hr />
+        <div className={adxExpanded ? 'case-study-content adxExpanded' : 'case-study-content collapsed'}>
           <h2>AdX – Dynamic display banner application</h2>
 
           <p>A custom application for the rapid, scalable production of display banners, balancing brand consistency, creative flexibility and production speed.</p>
@@ -44,7 +48,7 @@ function Folio({ setActivePage }: HomeProps) {
           <DisplayDemo src="/banners/HOP0015_Choice_Control_Accumulation_300x600/index.html" width={300} height={600}/>
           <DisplayDemo src="/banners/HOP0015_Choice_Control_Accumulation_160x600/index.html" width={160} height={600}/>
 
-    </div>
+          </div>
 
           <h4>The challenge</h4>
 
@@ -73,9 +77,60 @@ function Folio({ setActivePage }: HomeProps) {
           <p>AdX replaced a cumbersome spreadsheet-driven process with a purpose-built application that improved the way designers and developers created and managed dynamic display campaigns.</p>
         </div>
 
-        <button className="readMoreBttn" onClick={() => setExpanded(!expanded)}>
-          {expanded ? 'Show less' : 'Read more'}
+        <button className="readMoreBttn" onClick={() => setadxExpanded(!adxExpanded)}>
+          {adxExpanded ? 'Show less' : 'Read more'}
         </button>
+        <hr />
+        <div className={edmExpanded ? 'case-study-content edm-builder edmExpanded' : 'case-study-content edm-builder collapsed'}>
+          <h2>EDM-BUILDER</h2>
+          <p>A Node.js project that uses structured JSON data, components, helpers and MJML to produce bulletproof, email-ready HTML that's ready for preview and dispatch.</p>
+          <h4>The aims of this project are:</h4>
+          <ol>
+            <li>Automate repetitive production tasks using JSON data, components and helpers via Node.js.</li>
+            <li>Produce bulletproof, email-ready HTML.</li>
+            <li>Enable rapid previews for feedback and approval loops.</li>
+            <li>Automate dispatch by uploading images to an AWS S3 bucket and updating image src paths.</li>
+          </ol>
+          <p>I've learned the hard way not to underestimate the complexity of custom-coded EDMs.</p>
+          <p>The biggest challenge is getting EDMs to render consistently across the many different email clients.</p>
+          <p>I'll be posting this Node.js project to my GitHub account in the near future.</p>
+          <h4>Below is sample preview of EDM</h4>
+                <iframe
+        src='/edm/sample/preview.html'
+        title="edm-builder preview"
+        width="100%"
+        height="1200"
+        frameBorder="0"
+        scrolling="yes"
+      />
+        </div>
+
+        <button className="readMoreBttn" onClick={() => setedmExpanded(!edmExpanded)}>
+        {edmExpanded ? 'Show less' : 'Read more'}
+        </button>
+
+        <hr />
+
+        <div className={figmaGsapExpanded ? 'case-study-content figmaGsap-builder figmaGsapExpanded' : 'case-study-content figmaGsap-builder collapsed'}>
+          <h2>FIGMA-GSAP-BANNER-BUILDER</h2>
+          <p>A Figma plugin that enables you to export Figma frames as display banners, then write your own GSAP code to animate them. The UI provides a live preview of the banner, with animations updated as you edit your code.</p>
+          <p>This means you can design in Figma and focus on the GSAP animation.</p>
+          <h4>Below is sample output</h4>
+        
+
+          <div className="display-banners-container">
+          <DisplayDemo src="/banners/TBA0450/TBA0450_Desalination_160x600_ClickTag.html" width={160} height={600}/>
+          <DisplayDemo src="/banners/TBA0450/TBA0450_Desalination_300x600_ClickTag.html" width={300} height={600}/>
+          <DisplayDemo src="/banners/TBA0450/TBA0450_Desalination_300x250_ClickTag.html" width={300} height={250}/>
+          <DisplayDemo src="/banners/TBA0450/TBA0450_Desalination_320x480_ClickTag.html" width={320} height={480}/>
+          <DisplayDemo src="/banners/TBA0450/TBA0450_Desalination_320x50_ClickTag.html" width={320} height={50}/>
+          </div>
+        </div> 
+
+        <button className="readMoreBttn" onClick={() => setfigmaGsapExpanded(!figmaGsapExpanded)}>
+        {figmaGsapExpanded ? 'Show less' : 'Read more'}
+        </button>
+
       </article>
     </section>
   );

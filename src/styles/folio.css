@@ -1,11 +1,14 @@
 .folio {
-  max-width: 850px;
   margin: 0 auto;
-  padding: 50px 30px;
+  padding: 0px 20px;
   color: #292929;
   font-family: Arial, sans-serif;
   font-size: 15px;
   line-height: 1.6;
+}
+
+hr {
+  margin-top: 2rem;
 }
 
 .folio h1 {
@@ -17,6 +20,14 @@
   max-height: 480px;
   overflow: hidden;
   position: relative;
+}
+
+.case-study-content.figmaGsap-builder.collapsed {
+  max-height: 390px;
+}
+
+.case-study-content.edm-builder.collapsed {
+  max-height: 390px;
 }
 
 .case-study-content.expanded {
@@ -33,6 +44,7 @@
 }
 
 .readMoreBttn, .replayBttn {
+  margin: 10px 0px;
   background: #6EB440;
   color: #FFFFFF;
   border: none;
